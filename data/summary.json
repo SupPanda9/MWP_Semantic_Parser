@@ -1,0 +1,63 @@
+{
+  "num_variables": {
+    "mean": 1.45,
+    "min": 1,
+    "max": 3,
+    "distribution": {
+      "1": 2560,
+      "2": 1030,
+      "3": 390
+    }
+  },
+  "num_equations": {
+    "mean": 1.45,
+    "min": 1,
+    "max": 3,
+    "distribution": {
+      "1": 2520,
+      "2": 1110,
+      "3": 350
+    }
+  },
+  "num_constraints": {
+    "mean": 1.36,
+    "min": 0,
+    "max": 8,
+    "distribution": {
+      "1": 2530,
+      "2": 1050,
+      "3": 190,
+      "8": 10,
+      "4": 30,
+      "0": 170
+    }
+  },
+  "num_targets": {
+    "mean": 1,
+    "min": 1,
+    "max": 1,
+    "distribution": {
+      "1": 3980
+    }
+  },
+  "complexity": {
+    "C1": 2520,
+    "C2": 1070,
+    "C3": 390
+  },
+  "problem_type": {
+    "arithmetic_problem": 610,
+    "geometry_problem": 780,
+    "motion_problem": 480,
+    "fraction_or_ratio_problem": 1370,
+    "algebraic_problem": 740
+  },
+  "grade": {
+    "5": 1770,
+    "6": 1223,
+    "7": 987
+  },
+  "has_solution": {
+    "true": 3980
+  }
+}

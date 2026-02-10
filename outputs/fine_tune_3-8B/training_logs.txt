@@ -1,0 +1,91 @@
+root@29ba51960e72:~/llama-finetuning# python train.py
+📦 Loading model with 4-bit quantization...
+Loading checkpoint shards: 100%|██████████████████████████████████████| 4/4 [00:10<00:00,  2.71s/it]
+✅ Model loaded successfully!
+📂 Loading dataset...
+✅ Dataset loaded: 2780 train, 590 validation
+🔧 Setting up trainer...
+/usr/local/lib/python3.11/dist-packages/huggingface_hub/utils/_deprecation.py:100: FutureWarning: Deprecated argument(s) used in '__init__': dataset_text_field, max_seq_length. Will not be supported from version '1.0.0'.
+
+Deprecated positional argument(s) used in SFTTrainer, please use the SFTConfig to set these arguments instead.
+  warnings.warn(message, FutureWarning)
+/usr/local/lib/python3.11/dist-packages/trl/trainer/sft_trainer.py:283: UserWarning: You passed a `max_seq_length` argument to the SFTTrainer, the value you passed will override the one in the `SFTConfig`.
+  warnings.warn(
+/usr/local/lib/python3.11/dist-packages/trl/trainer/sft_trainer.py:321: UserWarning: You passed a `dataset_text_field` argument to the SFTTrainer, the value you passed will override the one in the `SFTConfig`.
+  warnings.warn(
+🚀 Starting training...
+  0%|                                                                      | 0/1041 [00:00<?, ?it/s]/usr/local/lib/python3.11/dist-packages/torch/_dynamo/eval_frame.py:600: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/usr/local/lib/python3.11/dist-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+{'loss': 1.1624, 'grad_norm': 0.2693938910961151, 'learning_rate': 0.00015625, 'epoch': 0.07}       
+{'loss': 0.1799, 'grad_norm': 0.07443353533744812, 'learning_rate': 0.0001998429930961944, 'epoch': 0.14}
+{'loss': 0.191, 'grad_norm': 0.08998078107833862, 'learning_rate': 0.0001991050979327243, 'epoch': 0.22}
+{'loss': 0.1293, 'grad_norm': 0.06961823254823685, 'learning_rate': 0.00019776703297598574, 'epoch': 0.29}
+{'loss': 0.1601, 'grad_norm': 0.07439553737640381, 'learning_rate': 0.0001958369014031635, 'epoch': 0.36}
+{'loss': 0.1115, 'grad_norm': 0.06146024540066719, 'learning_rate': 0.00019332639188306683, 'epoch': 0.43}
+{'loss': 0.1514, 'grad_norm': 0.08088803291320801, 'learning_rate': 0.00019025070779081062, 'epoch': 0.5}
+{'loss': 0.1064, 'grad_norm': 0.06235561892390251, 'learning_rate': 0.00018662847513781428, 'epoch': 0.58}
+{'eval_loss': 0.15838514268398285, 'eval_runtime': 110.0667, 'eval_samples_per_second': 5.36, 'eval_steps_per_second': 1.345, 'epoch': 0.58}                                                            
+ 19%|███████████▏                                              | 200/1041 [17:53<1:01:40,  4.40s/it/usr/local/lib/python3.11/dist-packages/torch/_dynamo/eval_frame.py:600: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/usr/local/lib/python3.11/dist-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+{'loss': 0.1285, 'grad_norm': 0.06854373216629028, 'learning_rate': 0.00018248162977468346, 'epoch': 0.65}
+{'loss': 0.0985, 'grad_norm': 0.05062493309378624, 'learning_rate': 0.00017783528455006295, 'epoch': 0.72}
+{'loss': 0.1202, 'grad_norm': 0.08241905272006989, 'learning_rate': 0.00017271757722993133, 'epoch': 0.79}
+{'loss': 0.0837, 'grad_norm': 0.060505304485559464, 'learning_rate': 0.00016715950009832243, 'epoch': 0.86}
+{'loss': 0.1087, 'grad_norm': 0.07254514843225479, 'learning_rate': 0.00016119471227139305, 'epoch': 0.94}
+{'loss': 0.0858, 'grad_norm': 0.08803193271160126, 'learning_rate': 0.0001548593358614426, 'epoch': 1.01}
+{'loss': 0.0809, 'grad_norm': 0.08839680999517441, 'learning_rate': 0.0001481917372252939, 'epoch': 1.08}
+{'loss': 0.0705, 'grad_norm': 0.09709957987070084, 'learning_rate': 0.00014123229462177045, 'epoch': 1.15}
+{'eval_loss': 0.16188904643058777, 'eval_runtime': 110.2949, 'eval_samples_per_second': 5.349, 'eval_steps_per_second': 1.342, 'epoch': 1.15}                                                           
+ 38%|███████████████████████                                     | 400/1041 [35:53<54:22,  5.09s/it/usr/local/lib/python3.11/dist-packages/torch/_dynamo/eval_frame.py:600: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/usr/local/lib/python3.11/dist-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+{'loss': 0.0803, 'grad_norm': 0.07778391242027283, 'learning_rate': 0.00013402315368531227, 'epoch': 1.22}
+{'loss': 0.0688, 'grad_norm': 0.08981402963399887, 'learning_rate': 0.0001266079721965556, 'epoch': 1.29}
+{'loss': 0.0761, 'grad_norm': 0.08963534235954285, 'learning_rate': 0.00011903165569551791, 'epoch': 1.37}
+{'loss': 0.0647, 'grad_norm': 0.08635837584733963, 'learning_rate': 0.00011134008553848674, 'epoch': 1.44}
+{'loss': 0.0646, 'grad_norm': 0.08684953302145004, 'learning_rate': 0.00010357984104547039, 'epoch': 1.51}
+{'loss': 0.0621, 'grad_norm': 0.09153743088245392, 'learning_rate': 9.57979174208552e-05, 'epoch': 1.58}
+{'loss': 0.0612, 'grad_norm': 0.08469533920288086, 'learning_rate': 8.804144115551249e-05, 'epoch': 1.65}
+{'loss': 0.0573, 'grad_norm': 0.089870385825634, 'learning_rate': 8.035738463384786e-05, 'epoch': 1.73}
+{'eval_loss': 0.16686685383319855, 'eval_runtime': 110.0966, 'eval_samples_per_second': 5.359, 'eval_steps_per_second': 1.344, 'epoch': 1.73}                                                           
+ 58%|██████████████████████████████████▌                         | 600/1041 [53:49<37:19,  5.08s/it/usr/local/lib/python3.11/dist-packages/torch/_dynamo/eval_frame.py:600: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/usr/local/lib/python3.11/dist-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+{'loss': 0.0615, 'grad_norm': 0.0768934115767479, 'learning_rate': 7.279228167410356e-05, 'epoch': 1.8}
+{'loss': 0.0529, 'grad_norm': 0.09482195228338242, 'learning_rate': 6.539194572456941e-05, 'epoch': 1.87}
+{'loss': 0.0562, 'grad_norm': 0.07667893916368484, 'learning_rate': 5.820119242227715e-05, 'epoch': 1.94}
+{'loss': 0.047, 'grad_norm': 0.08523838222026825, 'learning_rate': 5.1263568194332046e-05, 'epoch': 2.01}
+{'loss': 0.0376, 'grad_norm': 0.0762341171503067, 'learning_rate': 4.4621086545442815e-05, 'epoch': 2.09}
+{'loss': 0.0384, 'grad_norm': 0.10043726861476898, 'learning_rate': 3.831397362866475e-05, 'epoch': 2.16}
+{'loss': 0.036, 'grad_norm': 0.06928503513336182, 'learning_rate': 3.238042464015174e-05, 'epoch': 2.23}
+{'loss': 0.0352, 'grad_norm': 0.12898267805576324, 'learning_rate': 2.6856372513164173e-05, 'epoch': 2.3}
+{'eval_loss': 0.18489718437194824, 'eval_runtime': 110.1388, 'eval_samples_per_second': 5.357, 'eval_steps_per_second': 1.344, 'epoch': 2.3}                                                            
+ 77%|████████████████████████████████████████████▌             | 800/1041 [1:11:48<21:09,  5.27s/it/usr/local/lib/python3.11/dist-packages/torch/_dynamo/eval_frame.py:600: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/usr/local/lib/python3.11/dist-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+{'loss': 0.0354, 'grad_norm': 0.057769499719142914, 'learning_rate': 2.1775270312097474e-05, 'epoch': 2.37}
+{'loss': 0.0336, 'grad_norm': 0.09080363810062408, 'learning_rate': 1.7167888644329055e-05, 'epoch': 2.45}
+{'loss': 0.0336, 'grad_norm': 0.06595049798488617, 'learning_rate': 1.3062129316736038e-05, 'epoch': 2.52}
+{'loss': 0.0328, 'grad_norm': 0.10176990926265717, 'learning_rate': 9.482856365359471e-06, 'epoch': 2.59}
+{'loss': 0.0342, 'grad_norm': 0.060796257108449936, 'learning_rate': 6.451745481481508e-06, 'epoch': 2.66}
+{'loss': 0.0324, 'grad_norm': 0.08608795702457428, 'learning_rate': 3.987152745974887e-06, 'epoch': 2.73}
+{'loss': 0.0325, 'grad_norm': 0.06536334753036499, 'learning_rate': 2.1040034668551646e-06, 'epoch': 2.81}
+{'loss': 0.0314, 'grad_norm': 0.06683483719825745, 'learning_rate': 8.137017932238422e-07, 'epoch': 2.88}
+{'eval_loss': 0.18712718784809113, 'eval_runtime': 110.1341, 'eval_samples_per_second': 5.357, 'eval_steps_per_second': 1.344, 'epoch': 2.88}                                                           
+ 96%|██████████████████████████████████████████████████████▊  | 1000/1041 [1:29:48<03:32,  5.19s/it/usr/local/lib/python3.11/dist-packages/torch/_dynamo/eval_frame.py:600: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. In version 2.4 we will raise an exception if use_reentrant is not passed. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/usr/local/lib/python3.11/dist-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+{'loss': 0.0307, 'grad_norm': 0.06069646403193474, 'learning_rate': 1.240616529702976e-07, 'epoch': 2.95}
+{'train_runtime': 5587.2519, 'train_samples_per_second': 1.493, 'train_steps_per_second': 0.186, 'train_loss': 0.10050090202680582, 'epoch': 3.0}
+100%|█████████████████████████████████████████████████████████| 1041/1041 [1:33:07<00:00,  5.37s/it]
+💾 Saving model...
+✅ Model saved to: Llama-3-8B-BG-Math-Adapter
+🎉 Training complete!
